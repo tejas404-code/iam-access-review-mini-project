@@ -1,0 +1,11 @@
+user_id,username,department,role,is_admin,mfa_enabled,account_status,employment_status,last_login_days_ago
+1001,jane.smith,Finance,analyst,false,true,active,active,4
+1002,shared-payables,Finance,helpdesk_admin,true,false,active,active,12
+1003,michael.lee,IT,domain_admin,true,true,active,active,48
+1004,susan.park,HR,hr_specialist,false,false,active,active,15
+1005,temp.contractor,Operations,server_admin,true,false,active,contractor,95
+1006,david.nguyen,Sales,sales_manager,false,true,disabled,terminated,140
+1007,alex.admin,Marketing,security_admin,true,false,active,active,5
+1008,priya.patel,Security,security_analyst,false,true,active,active,7
+1009,robert.hall,IT,db_admin,true,true,active,active,120
+1010,laura.jones,Operations,operations_user,false,false,active,terminated,20

@@ -1,0 +1,21 @@
+user_id,username,department,role,severity,finding,recommendation
+1002,shared-payables,Finance,helpdesk_admin,Critical,Privileged account does not have MFA enabled,Require MFA immediately for all privileged access.
+1002,shared-payables,Finance,helpdesk_admin,Medium,Active account without MFA,Enroll the user in MFA to reduce account compromise risk.
+1002,shared-payables,Finance,helpdesk_admin,Medium,Potential shared or non-personal account naming pattern,Confirm business justification and enforce named-account access where possible.
+1002,shared-payables,Finance,helpdesk_admin,High,Potential over-privileged account outside core admin function,Validate least-privilege access and remove elevated role if not justified.
+1003,michael.lee,IT,domain_admin,High,Dormant privileged account (48 days since last login),Review privileged access necessity and rotate credentials or remove elevated rights.
+1004,susan.park,HR,hr_specialist,Medium,Active account without MFA,Enroll the user in MFA to reduce account compromise risk.
+1005,temp.contractor,Operations,server_admin,High,Inactive account with active access (95 days since last login),Review account ownership and disable or deprovision if no longer needed.
+1005,temp.contractor,Operations,server_admin,High,Dormant privileged account (95 days since last login),Review privileged access necessity and rotate credentials or remove elevated rights.
+1005,temp.contractor,Operations,server_admin,Critical,Privileged account does not have MFA enabled,Require MFA immediately for all privileged access.
+1005,temp.contractor,Operations,server_admin,Medium,Active account without MFA,Enroll the user in MFA to reduce account compromise risk.
+1005,temp.contractor,Operations,server_admin,Medium,Potential shared or non-personal account naming pattern,Confirm business justification and enforce named-account access where possible.
+1005,temp.contractor,Operations,server_admin,High,Potential over-privileged account outside core admin function,Validate least-privilege access and remove elevated role if not justified.
+1007,alex.admin,Marketing,security_admin,Critical,Privileged account does not have MFA enabled,Require MFA immediately for all privileged access.
+1007,alex.admin,Marketing,security_admin,Medium,Active account without MFA,Enroll the user in MFA to reduce account compromise risk.
+1007,alex.admin,Marketing,security_admin,Medium,Potential shared or non-personal account naming pattern,Confirm business justification and enforce named-account access where possible.
+1007,alex.admin,Marketing,security_admin,High,Potential over-privileged account outside core admin function,Validate least-privilege access and remove elevated role if not justified.
+1009,robert.hall,IT,db_admin,High,Inactive account with active access (120 days since last login),Review account ownership and disable or deprovision if no longer needed.
+1009,robert.hall,IT,db_admin,High,Dormant privileged account (120 days since last login),Review privileged access necessity and rotate credentials or remove elevated rights.
+1010,laura.jones,Operations,operations_user,Critical,Terminated user still has an active account,Disable the account immediately and validate all active sessions.
+1010,laura.jones,Operations,operations_user,Medium,Active account without MFA,Enroll the user in MFA to reduce account compromise risk.
